@@ -1,0 +1,6 @@
+{
+  "name": "دار سبأ للعطور — متجر العطور الملكية في اليمن",
+  "description": "متجر إلكتروني فاخر لبيع العطور والعود في اليمن بدعم الريال اليمني والسعودي ولوحة تحكم متكاملة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
